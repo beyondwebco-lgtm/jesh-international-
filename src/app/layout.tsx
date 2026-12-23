@@ -82,6 +82,7 @@ const organizationSchema = {
   '@type': 'Organization',
   name: SITE_CONFIG.name,
   url: SITE_CONFIG.siteUrl,
+  logo: `${SITE_CONFIG.siteUrl}/images/jesh-logo-full.png`,
   slogan: SITE_CONFIG.primaryTagline,
   founder: {
     '@type': 'Person',

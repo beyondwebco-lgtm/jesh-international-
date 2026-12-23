@@ -16,7 +16,7 @@ export function Footer() {
           <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-12 pb-16 border-b border-gold/15">
             {/* Brand column */}
             <div className="lg:col-span-4 space-y-6">
-              <BrandMark />
+              <BrandMark variant="full" />
               <p className="max-w-sm text-sm leading-relaxed text-ivory-muted/85">
                 Dedicated to bringing authentic Indian spices, 24 varieties of premium flavoured teas,
                 7 varieties of Assam tea leaves, and carefully selected agricultural products from farm to family.
