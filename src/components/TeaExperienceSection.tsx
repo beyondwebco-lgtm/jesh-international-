@@ -171,7 +171,7 @@ export function TeaExperienceSection() {
             {teaProducts.map((product, index) => (
               <div
                 key={product.id}
-                className="w-[84vw] sm:w-[360px] lg:w-[390px] shrink-0 snap-start"
+                className="w-[82vw] max-w-[390px] sm:w-[340px] lg:w-[380px] shrink-0 snap-start"
               >
                 <ProductCard product={product} index={index} tone="forest" />
               </div>

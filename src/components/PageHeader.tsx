@@ -28,7 +28,7 @@ export function PageHeader({
 }: PageHeaderProps) {
   return (
     <section
-      className={`relative overflow-hidden pt-36 pb-20 sm:pt-44 sm:pb-24 border-b border-gold/20 grain-overlay ${
+      className={`relative overflow-hidden pt-28 pb-16 sm:pt-40 sm:pb-24 border-b border-gold/20 grain-overlay ${
         tone === 'forest' ? 'bg-forest-deep' : 'bg-espresso-deep'
       }`}
     >
@@ -82,7 +82,7 @@ export function PageHeader({
         <SplitHeading
           text={title}
           as="h1"
-          className="max-w-4xl font-serif text-[clamp(2.6rem,5.4vw,4.7rem)] leading-[1.04] text-ivory"
+          className="max-w-4xl font-serif text-[clamp(2.2rem,5.4vw,4.7rem)] leading-[1.06] sm:leading-[1.04] text-ivory"
         />
 
         <Reveal delay={0.14}>

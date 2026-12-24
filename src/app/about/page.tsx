@@ -75,7 +75,7 @@ export default function AboutPage() {
             </div>
           </div>
 
-          <div className="mt-20 grid grid-cols-1 gap-px bg-gold/20 sm:grid-cols-2 lg:grid-cols-5 border border-gold/20">
+          <div className="mt-20 grid grid-cols-1 gap-px bg-gold/20 min-[480px]:grid-cols-2 lg:grid-cols-5 border border-gold/20">
             {BUSINESS_HIGHLIGHTS.map((item, idx) => (
               <Reveal key={item.label} delay={idx * 0.05} className="bg-espresso-deep p-7">
                 <p className="font-serif text-3xl sm:text-4xl text-gold-light">

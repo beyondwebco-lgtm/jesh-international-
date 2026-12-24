@@ -119,7 +119,7 @@ function EnquiryFormInner({ compact = false }: { compact?: boolean }) {
   const isWhatsAppConfigured = Boolean(SITE_CONFIG.contact.whatsappNumber.replace(/[^\d]/g, ''));
 
   const inputBase =
-    'w-full border border-gold/25 bg-espresso-deep/75 px-4 py-3 text-sm text-ivory placeholder:text-ivory-subtle/60 outline-none transition-colors duration-300 focus:border-gold focus:bg-espresso-deep';
+    'w-full border border-gold/25 bg-espresso-deep/75 px-4 py-3 text-base sm:text-sm text-ivory placeholder:text-ivory-subtle/60 outline-none transition-colors duration-300 focus:border-gold focus:bg-espresso-deep';
   const labelBase = 'block text-[11px] uppercase tracking-[0.2em] text-gold-light/90 mb-2';
 
   return (
@@ -254,7 +254,7 @@ function EnquiryFormInner({ compact = false }: { compact?: boolean }) {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between pt-2">
         <button
           type="submit"
-          className="inline-flex items-center justify-center gap-3 bg-gold px-8 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-espresso-deep transition-all duration-300 hover:bg-gold-light cursor-pointer"
+          className="inline-flex w-full sm:w-auto items-center justify-center gap-3 bg-gold px-8 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-espresso-deep transition-[background-color,color] duration-300 hover:bg-gold-light cursor-pointer"
         >
           {isWhatsAppConfigured ? (
             <>

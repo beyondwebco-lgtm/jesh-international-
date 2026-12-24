@@ -108,7 +108,7 @@ export default function HomePage() {
           </div>
 
           {/* 5 Business Highlights */}
-          <div className="mt-20 grid grid-cols-1 gap-px bg-gold/20 sm:grid-cols-2 lg:grid-cols-5 border border-gold/20">
+          <div className="mt-20 grid grid-cols-1 gap-px bg-gold/20 min-[480px]:grid-cols-2 lg:grid-cols-5 border border-gold/20">
             {BUSINESS_HIGHLIGHTS.map((item, idx) => (
               <Reveal key={item.label} delay={idx * 0.06} className="bg-espresso-deep/95 p-6 sm:p-7">
                 <p className="font-serif text-3xl sm:text-4xl text-gold-light">
@@ -166,7 +166,7 @@ export default function HomePage() {
           </div>
 
           {/* 7 Category quick cards strip */}
-          <div className="mb-16 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-7">
+          <div className="mb-16 grid grid-cols-2 gap-3.5 sm:gap-4 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-7">
             {PRODUCT_CATEGORIES.map((category) => (
               <Link
                 key={category.slug}

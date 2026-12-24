@@ -138,14 +138,14 @@ export function FounderSection({ expanded = false, id = 'founder' }: FounderSect
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16 xl:gap-20 lg:items-center">
           {/* LEFT: Framed Portrait */}
           <div className="lg:col-span-5">
-            <div className="relative mx-auto max-w-[460px] lg:max-w-none">
+            <div className="relative mx-auto max-w-[440px] lg:max-w-none pr-2.5 pb-2.5 sm:pr-0 sm:pb-0">
               {/* Architectural offset antique-gold back frame */}
               <motion.div
                 initial={prefersReduced ? false : { opacity: 0, x: 10, y: 10 }}
                 whileInView={{ opacity: 1, x: 0, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.95, delay: 0.22, ease: LUXURY_EASE }}
-                className="pointer-events-none absolute -bottom-3.5 -right-3.5 sm:-bottom-5 sm:-right-5 top-4 left-4 border border-gold/45"
+                className="pointer-events-none absolute -bottom-0 -right-0 sm:-bottom-5 sm:-right-5 top-4 left-4 border border-gold/45"
                 aria-hidden="true"
               />
 
@@ -298,7 +298,7 @@ export function FounderSection({ expanded = false, id = 'founder' }: FounderSect
               <div className="pt-2">
                 <Link
                   href="/contact/#enquiry"
-                  className="group inline-flex items-center gap-3 bg-gold px-8 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-espresso-deep transition-[background-color,color,transform] duration-300 hover:bg-gold-light"
+                  className="group inline-flex w-full sm:w-auto items-center justify-center gap-3 bg-gold px-8 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-espresso-deep transition-[background-color,color,transform] duration-300 hover:bg-gold-light"
                 >
                   <span>Connect With Us</span>
                   <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />

@@ -90,7 +90,7 @@ export function SourcingJourney() {
 
                   {/* Text block */}
                   <div
-                    className={`pl-14 md:pl-0 md:col-span-5 ${
+                    className={`pl-12 sm:pl-14 md:pl-0 md:col-span-5 ${
                       reversed ? 'md:order-2 md:col-start-8 md:text-left' : 'md:order-1 md:text-right'
                     }`}
                   >
@@ -109,7 +109,7 @@ export function SourcingJourney() {
 
                   {/* Image block */}
                   <div
-                    className={`pl-14 md:pl-0 md:col-span-5 ${
+                    className={`pl-12 sm:pl-14 md:pl-0 md:col-span-5 ${
                       reversed ? 'md:order-1 md:col-start-1' : 'md:order-2 md:col-start-8'
                     }`}
                   >

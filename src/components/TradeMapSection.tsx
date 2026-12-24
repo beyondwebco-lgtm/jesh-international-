@@ -436,7 +436,7 @@ export function TradeMapSection({ standalone = false }: { standalone?: boolean }
             <div className="pt-4">
               <Link
                 href="/contact/?intent=international#enquiry"
-                className="group flex w-full items-center justify-center gap-2.5 bg-gold px-6 py-4 text-[11px] font-semibold uppercase tracking-[0.2em] text-espresso-deep transition-colors hover:bg-gold-light text-center"
+                className="group flex w-full items-center justify-center gap-2.5 bg-gold px-5 sm:px-6 py-4 text-[10.5px] sm:text-[11px] font-semibold uppercase tracking-[0.16em] sm:tracking-[0.2em] text-espresso-deep transition-[background-color,color] hover:bg-gold-light text-center leading-snug"
               >
                 <span>Become Our International Trade Partner</span>
                 <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

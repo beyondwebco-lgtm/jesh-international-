@@ -204,7 +204,7 @@ export function HeroSlider() {
       onTouchEnd={handleTouchEnd}
       aria-roledescription="carousel"
       aria-label="Featured collections"
-      className="relative min-h-[92vh] lg:min-h-screen w-full overflow-hidden bg-espresso-deep flex flex-col justify-end focus:outline-none"
+      className="relative min-h-[100svh] w-full overflow-hidden bg-espresso-deep flex flex-col justify-end focus:outline-none"
     >
       {/* Crossfading photographic backgrounds with slow Ken Burns zoom & subtle mouse parallax */}
       <AnimatePresence mode="sync">
@@ -233,11 +233,11 @@ export function HeroSlider() {
 
       {/* Atmospheric layered dark overlays for crisp left-aligned typography without hiding right-side product details */}
       <div
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-espresso-deep/92 via-espresso-deep/58 to-espresso-deep/18"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-espresso-deep/94 via-espresso-deep/68 to-espresso-deep/28 lg:from-espresso-deep/92 lg:via-espresso-deep/58 lg:to-espresso-deep/18"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso via-espresso-deep/22 to-espresso-deep/56"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso via-espresso-deep/35 to-espresso-deep/56 lg:via-espresso-deep/22"
         aria-hidden="true"
       />
       <div
@@ -249,7 +249,7 @@ export function HeroSlider() {
       <SpiceParticles className="z-10 opacity-85" />
 
       {/* Main Content */}
-      <div className="relative z-20 mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-12 pt-36 pb-16 lg:pb-24">
+      <div className="relative z-20 mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 pt-28 pb-10 sm:pt-36 sm:pb-16 lg:pb-24">
         <div className="max-w-3xl">
           <AnimatePresence mode="wait">
             <motion.div
@@ -273,7 +273,7 @@ export function HeroSlider() {
                 initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.85, delay: 0.16, ease: LUXURY_EASE }}
-                className="font-serif text-[clamp(2.6rem,5.9vw,5.15rem)] font-medium leading-[1.04] tracking-[-0.02em] text-ivory text-balance"
+                className="font-serif text-[clamp(2.15rem,6vw,5.15rem)] font-medium leading-[1.05] sm:leading-[1.04] tracking-[-0.02em] text-ivory text-balance"
               >
                 {headingLines.map((line, i) => (
                   <span key={`${activeSlide.id}-line-${i}`} className="block">
@@ -314,22 +314,22 @@ export function HeroSlider() {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.75, delay: 0.4, ease: LUXURY_EASE }}
-                className="mt-9 sm:mt-10 flex flex-wrap items-center gap-4"
+                className="mt-8 sm:mt-10 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4"
               >
                 <Link
                   href={activeSlide.primaryCta.href}
-                  className="group inline-flex items-center gap-3 bg-gold px-7 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-espresso-deep transition-[background-color,color,border-color] duration-300 hover:bg-gold-light"
+                  className="group inline-flex w-full sm:w-auto items-center justify-center gap-2.5 sm:gap-3 bg-gold px-5 sm:px-7 py-3.5 sm:py-4 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-espresso-deep transition-[background-color,color,border-color] duration-300 hover:bg-gold-light text-center"
                 >
                   <span>{activeSlide.primaryCta.label}</span>
-                  <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                  <ArrowRight className="h-4 w-4 shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
 
                 <Link
                   href={activeSlide.secondaryCta.href}
-                  className="group inline-flex items-center gap-3 border border-ivory/45 bg-espresso-deep/45 px-7 py-4 text-xs font-medium uppercase tracking-[0.22em] text-ivory backdrop-blur-sm transition-[background-color,color,border-color] duration-300 hover:border-gold hover:bg-espresso-deep/75 hover:text-gold-light"
+                  className="group inline-flex w-full sm:w-auto items-center justify-center gap-2.5 sm:gap-3 border border-ivory/45 bg-espresso-deep/45 px-5 sm:px-7 py-3.5 sm:py-4 text-[11px] sm:text-xs font-medium uppercase tracking-[0.18em] sm:tracking-[0.22em] text-ivory backdrop-blur-sm transition-[background-color,color,border-color] duration-300 hover:border-gold hover:bg-espresso-deep/75 hover:text-gold-light text-center"
                 >
                   <span>{activeSlide.secondaryCta.label}</span>
-                  <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <ArrowUpRight className="h-4 w-4 shrink-0 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </Link>
               </motion.div>
             </motion.div>

@@ -55,11 +55,11 @@ export function Header() {
             : 'bg-gradient-to-b from-espresso-deep/85 via-espresso-deep/35 to-transparent border-b border-transparent py-5'
         }`}
       >
-        <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-5 sm:px-8 lg:px-12">
+        <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-3 sm:gap-4 px-4 sm:px-6 lg:px-8 xl:px-12">
           <BrandMark />
 
           {/* Desktop single-line navigation */}
-          <nav className="hidden lg:flex items-center gap-6 xl:gap-8" aria-label="Primary Navigation">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-7" aria-label="Primary Navigation">
             {NAV_LINKS.map((link) => {
               const active = isLinkActive(link.href);
               return (
@@ -67,7 +67,7 @@ export function Header() {
                   key={link.href}
                   href={link.href}
                   data-active={active}
-                  className={`nav-link-underline whitespace-nowrap text-[12px] uppercase tracking-[0.18em] transition-colors duration-300 ${
+                  className={`nav-link-underline whitespace-nowrap text-[10.5px] xl:text-[12px] uppercase tracking-[0.12em] xl:tracking-[0.18em] transition-colors duration-300 ${
                     active ? 'text-gold' : 'text-ivory/85 hover:text-ivory'
                   }`}
                 >
@@ -81,7 +81,7 @@ export function Header() {
           <div className="hidden lg:flex items-center shrink-0">
             <Link
               href="/contact/#enquiry"
-              className="group inline-flex items-center gap-2 whitespace-nowrap border border-gold/75 bg-gold/10 px-5 py-2.5 text-[11px] uppercase tracking-[0.2em] text-gold-light transition-all duration-300 hover:bg-gold hover:text-espresso-deep"
+              className="group inline-flex items-center gap-1.5 xl:gap-2 whitespace-nowrap border border-gold/75 bg-gold/10 px-3.5 xl:px-5 py-2 xl:py-2.5 text-[10px] xl:text-[11px] uppercase tracking-[0.15em] xl:tracking-[0.2em] text-gold-light transition-[background-color,color,border-color] duration-300 hover:bg-gold hover:text-espresso-deep"
             >
               <span>Request a Quote</span>
               <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -109,7 +109,7 @@ export function Header() {
             animate={{ opacity: 1, clipPath: 'inset(0% 0% 0% 0%)' }}
             exit={{ opacity: 0, clipPath: 'inset(0% 0% 100% 0%)' }}
             transition={{ duration: 0.48, ease: LUXURY_EASE }}
-            className="fixed inset-0 z-40 flex flex-col justify-between bg-espresso-deep px-6 pt-28 pb-10 lg:hidden grain-overlay"
+            className="fixed inset-0 z-40 flex flex-col justify-between overflow-y-auto bg-espresso-deep px-5 sm:px-8 pt-24 pb-8 sm:pt-28 sm:pb-10 lg:hidden grain-overlay"
           >
             <nav className="relative z-10 flex flex-col gap-2" aria-label="Mobile Navigation">
               {NAV_LINKS.map((link, idx) => {
