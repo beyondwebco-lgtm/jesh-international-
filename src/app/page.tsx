@@ -7,6 +7,7 @@ import {
 } from '@/data/site';
 import { PRODUCT_CATEGORIES } from '@/data/products';
 import { HeroSlider } from '@/components/HeroSlider';
+import { FounderSection } from '@/components/FounderSection';
 import { TeaExperienceSection } from '@/components/TeaExperienceSection';
 import { WhyChooseUsSection } from '@/components/WhyChooseUsSection';
 import { SourcingJourney } from '@/components/SourcingJourney';
@@ -126,7 +127,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. PRODUCT CATEGORIES OVERVIEW & FILTERABLE CATALOGUE */}
+      {/* 3. FOUNDER & PROPRIETOR SECTION */}
+      <FounderSection />
+
+      {/* 4. PRODUCT CATEGORIES OVERVIEW & FILTERABLE CATALOGUE */}
       <section
         id="products"
         className="relative bg-espresso-deep py-24 sm:py-32 text-ivory grain-overlay border-t border-gold/15"
@@ -203,67 +207,7 @@ export default function HomePage() {
       {/* 7. DOMESTIC & PLANNED INTERNATIONAL TRADE MAP */}
       <TradeMapSection />
 
-      {/* 8. PROPRIETOR SECTION */}
-      <section className="relative bg-espresso py-24 sm:py-32 text-ivory grain-overlay border-t border-gold/15">
-        <div className="relative z-10 mx-auto max-w-[1440px] px-6 sm:px-8 lg:px-12">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7 space-y-6">
-              <Reveal>
-                <p className="flex items-center gap-3 text-[11px] uppercase tracking-[0.28em] text-gold-light">
-                  <span className="inline-block h-px w-8 bg-gold" aria-hidden="true" />
-                  Leadership Note
-                </p>
-              </Reveal>
-
-              <SplitHeading
-                text="A Passion for Authenticity"
-                className="font-serif text-[clamp(2.4rem,4.5vw,4rem)] leading-[1.06] text-ivory"
-              />
-
-              <Reveal delay={0.12}>
-                <p className="max-w-2xl font-serif text-xl sm:text-2xl leading-relaxed text-ivory-muted/95 italic">
-                  “Our vision is to share the richness of authentic Indian spices and premium teas
-                  with families and businesses across India and beyond. Through natural sourcing and
-                  a commitment to quality, we aim to build lasting relationships with our customers
-                  and trade partners.”
-                </p>
-              </Reveal>
-
-              <Reveal delay={0.2}>
-                <div className="pt-4 border-t border-gold/20 max-w-md space-y-2">
-                  <p className="font-serif text-2xl sm:text-3xl text-gold-light">
-                    {SITE_CONFIG.proprietor}
-                  </p>
-                  <p className="text-xs uppercase tracking-[0.24em] text-ivory-subtle">
-                    {SITE_CONFIG.proprietorRole}
-                  </p>
-                  <p className="pt-3 text-[11px] uppercase tracking-[0.34em] text-gold">
-                    “{SITE_CONFIG.primaryTagline}”
-                  </p>
-                </div>
-              </Reveal>
-            </div>
-
-            <div className="lg:col-span-5">
-              <MaskReveal delay={0.12}>
-                <div className="overflow-hidden border border-gold/30 bg-espresso-deep p-3">
-                  <div className="relative aspect-[4/5] w-full overflow-hidden">
-                    <img
-                      src="/images/proprietor-editorial.webp"
-                      alt="Antique brass mortar and pestle surrounded by whole cardamom, cinnamon, cloves, dried rose petals and loose Assam tea on dark wood"
-                      loading="lazy"
-                      className="h-full w-full object-cover object-center"
-                    />
-                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso-deep/65 via-transparent to-transparent" />
-                  </div>
-                </div>
-              </MaskReveal>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 9. WHOLESALE ENQUIRY SECTION */}
+      {/* 8. WHOLESALE ENQUIRY SECTION */}
       <section
         id="enquiry"
         className="relative bg-espresso-deep py-24 sm:py-32 text-ivory grain-overlay border-t border-gold/20"

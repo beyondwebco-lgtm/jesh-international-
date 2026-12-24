@@ -1,11 +1,10 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
 import { SITE_CONFIG, BUSINESS_HIGHLIGHTS } from '@/data/site';
 import { PageHeader } from '@/components/PageHeader';
+import { FounderSection } from '@/components/FounderSection';
 import { WhyChooseUsSection } from '@/components/WhyChooseUsSection';
 import { SourcingJourney } from '@/components/SourcingJourney';
-import { Reveal, SplitHeading, MaskReveal } from '@/components/Reveal';
+import { Reveal, MaskReveal } from '@/components/Reveal';
 
 export const metadata: Metadata = {
   title: 'About Us',
@@ -93,61 +92,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Proprietor Section */}
-      <section className="relative bg-espresso-deep py-20 sm:py-28 text-ivory grain-overlay border-t border-gold/15">
-        <div className="relative z-10 mx-auto max-w-[1440px] px-6 sm:px-8 lg:px-12">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-7 space-y-6">
-              <Reveal>
-                <p className="text-[11px] uppercase tracking-[0.28em] text-gold-light">Proprietor</p>
-              </Reveal>
-              <SplitHeading
-                text="A Passion for Authenticity"
-                className="font-serif text-4xl sm:text-5xl text-ivory leading-tight"
-              />
-              <Reveal delay={0.12}>
-                <p className="max-w-2xl font-serif text-xl sm:text-2xl italic leading-relaxed text-ivory-muted">
-                  “Our vision is to share the richness of authentic Indian spices and premium teas
-                  with families and businesses across India and beyond. Through natural sourcing and
-                  a commitment to quality, we aim to build lasting relationships with our customers
-                  and trade partners.”
-                </p>
-                <div className="mt-8 border-t border-gold/20 pt-5 max-w-md">
-                  <p className="font-serif text-2xl sm:text-3xl text-gold-light">
-                    {SITE_CONFIG.proprietor}
-                  </p>
-                  <p className="mt-1 text-xs uppercase tracking-[0.22em] text-ivory-subtle">
-                    {SITE_CONFIG.proprietorRole}
-                  </p>
-                </div>
-                <div className="mt-8">
-                  <Link
-                    href="/contact/#enquiry"
-                    className="inline-flex items-center gap-2.5 bg-gold px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.2em] text-espresso-deep transition-colors hover:bg-gold-light"
-                  >
-                    <span>Connect With Us</span>
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
-                </div>
-              </Reveal>
-            </div>
-            <div className="lg:col-span-5">
-              <MaskReveal delay={0.12}>
-                <div className="overflow-hidden border border-gold/25 bg-espresso p-3">
-                  <div className="relative aspect-[4/5] w-full overflow-hidden">
-                    <img
-                      src="/images/proprietor-editorial.webp"
-                      alt="Brass mortar and pestle with whole spices and loose Assam tea on dark wood"
-                      loading="lazy"
-                      className="h-full w-full object-cover"
-                    />
-                  </div>
-                </div>
-              </MaskReveal>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Founder & Proprietor Section (expanded biography) */}
+      <FounderSection expanded />
 
       <WhyChooseUsSection />
       <SourcingJourney />
