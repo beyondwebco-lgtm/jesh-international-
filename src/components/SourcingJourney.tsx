@@ -52,7 +52,7 @@ export function SourcingJourney() {
           {/* Scroll-driven animated gold spine */}
           <motion.div
             style={prefersReduced ? { scaleY: 1 } : { scaleY: lineScaleY, transformOrigin: 'top center' }}
-            className="hidden md:block absolute top-0 bottom-0 left-1/2 -translate-x-1/2 w-px bg-gradient-to-b from-gold via-saffron to-gold"
+            className="hidden md:block absolute top-0 bottom-0 left-1/2 -translate-x-1/2 w-px bg-gradient-to-b from-gold via-saffron to-gold will-change-transform"
             aria-hidden="true"
           />
 
@@ -120,7 +120,8 @@ export function SourcingJourney() {
                             src={item.image}
                             alt={item.alt}
                             loading="lazy"
-                            className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-105"
+                            decoding="async"
+                            className="h-full w-full object-cover object-center will-change-transform transition-transform duration-700 hover:scale-105"
                           />
                           <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso-deep/45 via-transparent to-transparent" />
                         </div>

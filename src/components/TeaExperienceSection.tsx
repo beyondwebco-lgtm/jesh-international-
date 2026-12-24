@@ -38,7 +38,8 @@ export function TeaExperienceSection() {
         <img
           src="/images/farm-assam.webp"
           alt=""
-          className="h-full w-full object-cover object-center mix-blend-luminosity"
+          decoding="async"
+          className="h-full w-full object-cover object-center grayscale contrast-95"
           loading="lazy"
         />
       </div>
@@ -48,7 +49,7 @@ export function TeaExperienceSection() {
       />
 
       {/* Delicate rising tea steam wisps */}
-      <div className="pointer-events-none absolute right-[12%] top-[10%] h-80 w-64 overflow-hidden opacity-75" aria-hidden="true">
+      <div className="pointer-events-none absolute right-[12%] top-[10%] h-80 w-64 overflow-hidden opacity-75" style={{ contain: 'strict' }} aria-hidden="true">
         <div className="tea-steam absolute bottom-0 left-10 h-56 w-16 rounded-full bg-ivory/15 blur-2xl" />
         <div className="tea-steam-delay-1 absolute bottom-0 left-24 h-64 w-20 rounded-full bg-gold-light/12 blur-3xl" />
         <div className="tea-steam-delay-2 absolute bottom-0 left-40 h-52 w-14 rounded-full bg-ivory/12 blur-2xl" />

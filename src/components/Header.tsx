@@ -49,7 +49,7 @@ export function Header() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        className={`fixed top-0 left-0 right-0 z-50 transform-gpu transition-[background-color,border-color,padding,box-shadow] duration-500 ${
           solidHeader
             ? 'bg-espresso-deep/95 backdrop-blur-md border-b border-gold/20 py-3.5 shadow-[0_12px_40px_rgba(0,0,0,0.45)]'
             : 'bg-gradient-to-b from-espresso-deep/85 via-espresso-deep/35 to-transparent border-b border-transparent py-5'

@@ -36,10 +36,10 @@ export function ProductCard({ product, index = 0, tone = 'espresso' }: ProductCa
           alt={product.alt}
           loading="lazy"
           decoding="async"
-          className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
+          className="h-full w-full object-cover object-center will-change-transform transition-transform duration-700 ease-out group-hover:scale-105"
         />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-espresso-deep/75 via-transparent to-espresso-deep/15" />
-        <span className="absolute top-3.5 left-3.5 border border-gold/40 bg-espresso-deep/80 px-2.5 py-1 text-[10px] uppercase tracking-[0.2em] text-gold-light backdrop-blur-sm">
+        <span className="absolute top-3.5 left-3.5 border border-gold/40 bg-espresso-deep/92 px-2.5 py-1 text-[10px] uppercase tracking-[0.2em] text-gold-light">
           {product.categoryLabel}
         </span>
       </div>

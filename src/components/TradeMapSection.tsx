@@ -309,7 +309,10 @@ export function TradeMapSection({ standalone = false }: { standalone?: boolean }
                         strokeWidth="1"
                         animate={{ scale: [0.8, 1.35, 0.8], opacity: [0.65, 0.12, 0.65] }}
                         transition={{ duration: 3.4, repeat: Infinity, ease: 'easeInOut' }}
-                        style={{ transformOrigin: `${market.xy[0]}px ${market.xy[1]}px` }}
+                        style={{
+                          transformOrigin: `${market.xy[0]}px ${market.xy[1]}px`,
+                          willChange: 'transform, opacity',
+                        }}
                       />
                       <circle
                         cx={market.xy[0]}

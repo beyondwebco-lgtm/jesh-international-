@@ -318,7 +318,7 @@ export function HeroSlider() {
               >
                 <Link
                   href={activeSlide.primaryCta.href}
-                  className="group inline-flex items-center gap-3 bg-gold px-7 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-espresso-deep transition-all duration-300 hover:bg-gold-light"
+                  className="group inline-flex items-center gap-3 bg-gold px-7 py-4 text-xs font-semibold uppercase tracking-[0.22em] text-espresso-deep transition-[background-color,color,border-color] duration-300 hover:bg-gold-light"
                 >
                   <span>{activeSlide.primaryCta.label}</span>
                   <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -326,7 +326,7 @@ export function HeroSlider() {
 
                 <Link
                   href={activeSlide.secondaryCta.href}
-                  className="group inline-flex items-center gap-3 border border-ivory/45 bg-espresso-deep/45 px-7 py-4 text-xs font-medium uppercase tracking-[0.22em] text-ivory backdrop-blur-sm transition-all duration-300 hover:border-gold hover:bg-espresso-deep/75 hover:text-gold-light"
+                  className="group inline-flex items-center gap-3 border border-ivory/45 bg-espresso-deep/45 px-7 py-4 text-xs font-medium uppercase tracking-[0.22em] text-ivory backdrop-blur-sm transition-[background-color,color,border-color] duration-300 hover:border-gold hover:bg-espresso-deep/75 hover:text-gold-light"
                 >
                   <span>{activeSlide.secondaryCta.label}</span>
                   <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
