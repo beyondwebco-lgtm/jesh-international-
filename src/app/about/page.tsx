@@ -59,8 +59,8 @@ export default function AboutPage() {
                   <p>
                     Our spice portfolio highlights whole and ground spices sourced from renowned
                     Indian origins including Kerala and Northeast India, while our tea range
-                    includes 24 varieties of premium flavoured teas and 7 varieties of Assam tea
-                    leaves sourced directly from a tea blender in Guwahati, Assam.
+                    includes 9 varieties of premium flavoured teas sourced directly from a tea
+                    blender in Guwahati, Assam.
                   </p>
                 </div>
                 <blockquote className="mt-8 border-l-2 border-gold pl-6 py-2">

@@ -151,8 +151,8 @@ export default function HomePage() {
             </div>
             <Reveal delay={0.14} className="max-w-md space-y-4">
               <p className="text-sm sm:text-base leading-relaxed text-ivory-muted/85">
-                Explore seven carefully curated categories — from Kerala whole spices and ground
-                chillies to 24 flavoured teas, Assam leaves, agricultural produce, seasonal fruits,
+                Explore six carefully curated categories — from whole spices and ground
+                chillies to 9 premium flavoured teas, agricultural produce, seasonal fruits,
                 and cashew nuts.
               </p>
               <Link

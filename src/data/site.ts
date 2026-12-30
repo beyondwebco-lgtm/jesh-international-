@@ -96,16 +96,10 @@ export const BUSINESS_HIGHLIGHTS = [
     detail: 'Supplying across Karnataka, Andhra Pradesh, and Rajasthan',
   },
   {
-    value: '24',
+    value: '9',
     suffix: ' Blends',
     label: 'Premium Flavoured Teas',
     detail: 'Sourced directly from a tea blender in Guwahati, Assam',
-  },
-  {
-    value: '7',
-    suffix: ' Varieties',
-    label: 'Assam Tea Leaves',
-    detail: 'Selected whole and loose-leaf Assam teas',
   },
   {
     value: 'B2B',

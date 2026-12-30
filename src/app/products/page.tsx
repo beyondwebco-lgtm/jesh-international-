@@ -8,7 +8,7 @@ import { ProductCatalogClient } from '@/components/ProductCatalogClient';
 export const metadata: Metadata = {
   title: 'Our Products',
   description:
-    'Browse all seven product categories from JESH INTERNATIONAL: Whole Spices, Ground Spices, Premium Flavoured Teas, Assam Tea Leaves, Fresh Agricultural Products, Seasonal Fruits, and Nuts.',
+    'Browse all six product categories from JESH INTERNATIONAL: Whole Spices, Ground Spices, Premium Flavoured Teas, Fresh Agricultural Products, Seasonal Fruits, and Nuts.',
 };
 
 export default function ProductsPage() {
@@ -17,7 +17,7 @@ export default function ProductsPage() {
       <PageHeader
         eyebrow="Complete Product Portfolio"
         title="Our Products"
-        description="Explore seven carefully sourced categories spanning Indian whole and ground spices, 9 premium flavoured teas, 7 varieties of Assam tea leaves, fresh agricultural produce, seasonal fruits, and cashew nuts."
+        description="Explore six carefully sourced categories spanning Indian whole and ground spices, 9 premium flavoured teas, fresh agricultural produce, seasonal fruits, and cashew nuts."
         image="/images/hero-spices.webp"
         imageAlt="Curated Indian spices on dark rustic wood"
         breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Our Products' }]}

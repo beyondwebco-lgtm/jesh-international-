@@ -5,7 +5,7 @@ import { CategoryPageTemplate } from '@/components/CategoryPageTemplate';
 export const metadata: Metadata = {
   title: 'Premium Flavoured Teas',
   description:
-    '24 varieties of premium flavoured teas sourced directly from a tea blender in Guwahati, Assam — including Peach Tea, Refreshing Green Tea, Masala Blend Tea, and Rose Tea.',
+    '9 varieties of premium flavoured teas, green teas, and Assam CTC & masala blends sourced directly from a tea blender in Guwahati, Assam.',
 };
 
 export default function PremiumTeasPage() {

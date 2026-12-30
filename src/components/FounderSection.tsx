@@ -261,8 +261,8 @@ export function FounderSection({ expanded = false, id = 'founder' }: FounderSect
                 {expanded && (
                   <p>
                     Through close sourcing across established Indian growing regions — including
-                    whole spices from Kerala and Northeast India, as well as 24 premium flavoured
-                    tea varieties and 7 varieties of Assam tea leaves sourced directly from a tea
+                    whole spices from Northeast India &amp; Nizamabad, as well as 9 premium flavoured
+                    tea varieties sourced directly from a tea
                     blender in Guwahati, Assam — she continues to focus on honest trade, natural
                     goodness, and lasting relationships with retailers, distributors, hospitality
                     buyers, and future international trade partners.

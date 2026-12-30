@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: '%s | JESH INTERNATIONAL',
   },
   description:
-    'JESH INTERNATIONAL brings naturally sourced Indian spices, 24 varieties of premium flavoured teas, 7 varieties of Assam tea leaves, fresh agricultural produce, seasonal fruits, and cashews — From Farm to Family.',
+    'JESH INTERNATIONAL brings naturally sourced Indian spices, 9 varieties of premium flavoured teas, fresh agricultural produce, seasonal fruits, and cashews — From Farm to Family.',
   keywords: [
     'JESH INTERNATIONAL',
     'Indian spices wholesale',
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     siteName: SITE_CONFIG.name,
     title: 'JESH INTERNATIONAL — From Farm to Family',
     description:
-      'Authentic Indian spices, 24 varieties of premium flavoured teas from Guwahati, Assam, agricultural produce, seasonal fruits, and wholesale supply.',
+      'Authentic Indian spices, 9 varieties of premium flavoured teas from Guwahati, Assam, agricultural produce, seasonal fruits, and wholesale supply.',
     images: [
       {
         url: '/images/hero-spices.webp',

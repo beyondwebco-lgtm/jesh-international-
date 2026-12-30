@@ -2,7 +2,6 @@ export type CategorySlug =
   | 'whole-spices'
   | 'ground-spices'
   | 'premium-teas'
-  | 'assam-tea'
   | 'agricultural-products'
   | 'seasonal-fruits'
   | 'nuts';
@@ -58,7 +57,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Finely prepared single-origin chilli and turmeric powders offering rich aroma, authentic flavour, and naturally sourced culinary warmth.',
     originNote: 'Naturally sourced with authentic Indian flavour',
-    heroImage: '/images/prod-kashmiri-powder.webp',
+    heroImage: '/images/prod-kashmiri-powder.jpg',
     heroAlt: 'Deep crimson Kashmiri chilli powder inside an antique brass bowl',
     highlights: [
       'Rich natural aroma and colour',
@@ -71,41 +70,24 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     slug: 'premium-teas',
     name: 'Premium Flavoured Teas',
     shortName: 'Premium Teas',
-    eyebrow: 'Category 03 · 24 Flavoured Varieties',
+    eyebrow: 'Category 03 · 9 Flavoured & Assam Varieties',
     description:
-      'An expansive collection of 24 premium flavoured tea varieties, sourced directly from a dedicated tea blender in Guwahati, Assam.',
+      'A curated collection of 9 premium flavoured teas, green teas, and classic Assam CTC & masala blends sourced directly from a dedicated tea blender in Guwahati, Assam.',
     originNote: 'Direct sourcing from Guwahati, Assam',
     heroImage: '/images/tea-experience.webp',
     heroAlt: 'Steaming glass teapot with loose Assam tea leaves, dried rose petals, and peach slices',
     highlights: [
-      '24 premium flavoured tea varieties available',
+      '9 curated flavoured, green, and Assam CTC teas',
       'Direct sourcing from a tea blender in Guwahati, Assam',
-      'Selected signature blends plus additional flavoured varieties',
+      'Hot, iced, and wholesale supply options available',
     ],
     route: '/products/premium-teas/',
-  },
-  {
-    slug: 'assam-tea',
-    name: 'Assam Tea Leaves',
-    shortName: 'Assam Tea Leaves',
-    eyebrow: 'Category 04 · 7 Leaf Varieties',
-    description:
-      'Seven varieties of Assam tea leaves sourced directly from Guwahati, Assam — curated for rich character and wholesale supply.',
-    originNote: 'Direct sourcing from Guwahati, Assam',
-    heroImage: '/images/prod-assam-leaves.webp',
-    heroAlt: 'Twisted dark whole Assam black tea leaves in an antique brass scoop',
-    highlights: [
-      'Seven distinct varieties of Assam tea leaves',
-      'Sourced directly from Guwahati, Assam',
-      'Wholesale enquiries welcome for tea retailers and buyers',
-    ],
-    route: '/products/assam-tea/',
   },
   {
     slug: 'agricultural-products',
     name: 'Fresh Agricultural Products',
     shortName: 'Agricultural Products',
-    eyebrow: 'Category 05 · Culinary Essentials',
+    eyebrow: 'Category 04 · Culinary Essentials',
     description:
       'Everyday fresh Indian kitchen staples — onions, garlic, and ginger — supplied to regional markets and wholesale trade buyers.',
     originNote: 'Fresh regional agricultural sourcing',
@@ -122,7 +104,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     slug: 'seasonal-fruits',
     name: 'Seasonal Fruits',
     shortName: 'Seasonal Fruits',
-    eyebrow: 'Category 06 · Harvest Offerings',
+    eyebrow: 'Category 05 · Harvest Offerings',
     description:
       'Seasonal Indian mangoes and pomegranates selected for natural sweetness, vibrant presentation, and trade distribution.',
     originNote: 'Seasonal Indian fruit harvests',
@@ -139,7 +121,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     slug: 'nuts',
     name: 'Nuts',
     shortName: 'Nuts',
-    eyebrow: 'Category 07 · Selected Dry Fruit',
+    eyebrow: 'Category 06 · Selected Dry Fruit',
     description:
       'Creamy, whole Indian cashew nuts suited for culinary kitchens, confectionery, retail shelves, and wholesale buyers.',
     originNote: 'Selected Indian cashew supply',
@@ -236,7 +218,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription:
       'Glossy crimson whole Kashmiri chillies cherished for vibrant ruby colour and mellow, fruity warmth without artificial dyes.',
     originTag: 'India',
-    image: '/images/prod-kashmiri-chilli.webp',
+    image: '/images/prod-kashmiri-chilli.jpg',
     alt: 'Deep crimson wrinkled whole dried Kashmiri chillies on dark matte slate',
     featured: false,
   },
@@ -274,7 +256,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription:
       'Velvety deep-red Kashmiri chilli powder bringing rich natural hue and gentle warmth with no artificial colours or preservatives.',
     originTag: 'Naturally Sourced',
-    image: '/images/prod-kashmiri-powder.webp',
+    image: '/images/prod-kashmiri-powder.jpg',
     alt: 'Deep red Kashmiri chilli powder in an antique brass bowl with wooden spoon',
     featured: true,
   },
@@ -303,41 +285,53 @@ export const PRODUCTS: ProductItem[] = [
     featured: true,
   },
 
-  // Premium Flavoured Teas
+  // Premium Flavoured Teas (9 varieties)
   {
-    id: 'peach-tea',
-    name: 'Peach Tea',
+    id: 'premium-ctc-milk-black-tea',
+    name: 'Premium CTC Milk & Black Tea',
     category: 'premium-teas',
     categoryLabel: 'Premium Flavoured Teas',
     shortDescription:
-      'A smooth, fragrant Assam-based flavoured tea pairing bright orchard peach notes with a refined amber brew.',
+      'Rich, full-bodied Assam CTC tea leaves crafted for both robust milk tea and brisk, aromatic black tea — sourced directly from Guwahati, Assam.',
     originTag: 'Guwahati, Assam',
-    image: '/images/prod-peach-tea.webp',
-    alt: 'Golden amber peach tea in a clear glass cup with a ripe peach slice and steam',
+    image: '/images/prod-assam-leaves.webp',
+    alt: 'Rich dark twisted Assam CTC black tea leaves piled inside an antique brass scoop',
     featured: true,
   },
   {
-    id: 'refreshing-green-tea',
-    name: 'Refreshing Green Tea',
+    id: 'masala-blend-milk-black-tea',
+    name: 'Masala Blend Milk & Black Tea',
     category: 'premium-teas',
     categoryLabel: 'Premium Flavoured Teas',
     shortDescription:
-      'A crisp, delicate infusion crafted from selected leaves for a clean, uplifting cup enjoyed morning or afternoon.',
-    originTag: 'Guwahati, Assam',
-    image: '/images/prod-green-tea.webp',
-    alt: 'Luminous pale jade green tea in a handcrafted dark stoneware cup',
-    featured: true,
-  },
-  {
-    id: 'masala-blend-tea',
-    name: 'Masala Blend Tea',
-    category: 'premium-teas',
-    categoryLabel: 'Premium Flavoured Teas',
-    shortDescription:
-      'An aromatic blend marrying robust Assam tea with comforting warm spice character for classic Indian tea rituals.',
+      'An aromatic blend marrying robust Assam tea with comforting warm Indian spices, ideal for both milk tea and black tea.',
     originTag: 'Guwahati, Assam',
     image: '/images/prod-masala-tea.webp',
     alt: 'Warm spiced amber masala tea beside whole cardamom, cinnamon, and cloves',
+    featured: true,
+  },
+  {
+    id: 'slim-tox-relax-green-tea',
+    name: 'Slim Tox Relax Green Tea',
+    category: 'premium-teas',
+    categoryLabel: 'Premium Flavoured Teas',
+    shortDescription:
+      'A calming blend of green tea, hibiscus, and garcinia cambogia with soothing tulsi and valerian root, infused with nettle, anise seed, ginger, turmeric, senna leaves, and arjun bark. Promotes relaxation and detoxification.',
+    originTag: 'Guwahati, Assam',
+    image: '/images/prod-slimtox-tea.jpg',
+    alt: 'Loose-leaf Slim Tox Relax Green Tea blend with hibiscus petals, herbs, and spices',
+    featured: true,
+  },
+  {
+    id: 'peach-tea',
+    name: 'Peach Iced Tea',
+    category: 'premium-teas',
+    categoryLabel: 'Premium Flavoured Teas',
+    shortDescription:
+      'A delightful blend of premium Darjeeling black tea, succulent peach fruit bits, and natural peach flavour. Light, fruity, and invigorating, offering a balance of sweetness and freshness with the enriching benefits of black tea.',
+    originTag: 'Iced Tea · Guwahati, Assam',
+    image: '/images/prod-peach-tea.webp',
+    alt: 'Golden amber peach tea in a clear glass cup with a ripe peach slice and steam',
     featured: true,
   },
   {
@@ -346,36 +340,58 @@ export const PRODUCTS: ProductItem[] = [
     category: 'premium-teas',
     categoryLabel: 'Premium Flavoured Teas',
     shortDescription:
-      'A graceful floral blend uniting loose tea leaves with delicate rose aroma for an aromatic, soothing pour.',
-    originTag: 'Guwahati, Assam',
+      'A delicate and aromatic blend of premium tea leaves infused with the fragrant essence of rose flavour and real rose petals. Best enjoyed iced, this soothing floral tea is perfect for relaxation and unwinding.',
+    originTag: 'Iced Tea · Guwahati, Assam',
     image: '/images/prod-rose-tea.webp',
     alt: 'Amber rose tea in a glass teacup adorned with dried pink rose petals',
     featured: true,
   },
   {
-    id: 'additional-flavoured-teas',
-    name: 'Additional Flavoured Tea Varieties',
+    id: 'berries-jungle-green-tea',
+    name: 'Berries Jungle Green Tea',
     category: 'premium-teas',
     categoryLabel: 'Premium Flavoured Teas',
     shortDescription:
-      'Part of our full catalogue of 24 premium flavoured tea varieties sourced directly from a tea blender in Guwahati, Assam. Enquire to receive the complete flavour list.',
-    originTag: '24 Varieties Available',
+      'Prepared hot or as iced tea — a luscious medley of premium tea blended with blueberries, cranberries, strawberries, and a hint of strawberry flavour. Bursting with fruity richness and antioxidants for a refreshing, vibrant taste.',
+    originTag: 'Hot / Cold · Guwahati, Assam',
+    image: '/images/prod-berries-jungle-tea.jpg',
+    alt: 'Loose-leaf Berries Jungle Green Tea with dried blueberries, cranberries, and strawberries',
+    featured: true,
+  },
+  {
+    id: 'honey-ginger-green-tea',
+    name: 'Honey Ginger Green Tea',
+    category: 'premium-teas',
+    categoryLabel: 'Premium Flavoured Teas',
+    shortDescription:
+      'Combines the soothing essence of premium green tea with the natural sweetness of honey and the warming kick of ginger flakes. An invigorating balance of sweet and spicy flavours with the natural benefits of honey and ginger.',
+    originTag: 'Guwahati, Assam',
     image: '/images/prod-assorted-teas.webp',
-    alt: 'Assorted tasting bowls holding distinct loose-leaf flavoured teas on forest-green linen',
+    alt: 'Warm loose-leaf Honey Ginger Green Tea poured beside botanical infusions',
     featured: false,
   },
-
-  // Assam Tea Leaves
   {
-    id: 'assam-tea-leaves',
-    name: 'Assam Tea Leaves (7 Varieties)',
-    category: 'assam-tea',
-    categoryLabel: 'Assam Tea Leaves',
+    id: 'ten-herbs-green-tea',
+    name: 'Ten Herbs Green Tea',
+    category: 'premium-teas',
+    categoryLabel: 'Premium Flavoured Teas',
     shortDescription:
-      'Seven varieties of Assam tea leaves sourced directly from Guwahati, Assam. Contact us for wholesale details on our available leaf selections.',
+      'A robust blend of green tea with amla, tulsi, and giloy, complemented by warming cinnamon, ginger, turmeric, mint, fennel, black pepper, and ashwagandha to support immunity through a refreshing, revitalizing herbal infusion.',
+    originTag: 'Hot · Guwahati, Assam',
+    image: '/images/prod-ten-herbs-tea.jpg',
+    alt: 'Loose-leaf Ten Herbs Green Tea blend with turmeric pieces, fennel, and botanicals',
+    featured: false,
+  },
+  {
+    id: 'refreshing-green-tea',
+    name: 'Refreshing Green Tea',
+    category: 'premium-teas',
+    categoryLabel: 'Premium Flavoured Teas',
+    shortDescription:
+      'A revitalizing blend of green tea with refreshing lemongrass and cooling mint. This invigorating infusion delivers a crisp, aromatic flavour, perfect for a quick energy boost and a soothing experience any time of day.',
     originTag: 'Guwahati, Assam',
-    image: '/images/prod-assam-leaves.webp',
-    alt: 'Rich dark twisted Assam black tea leaves piled inside an antique brass scoop',
+    image: '/images/prod-green-tea.webp',
+    alt: 'Luminous pale jade green tea in a handcrafted dark stoneware cup',
     featured: true,
   },
 

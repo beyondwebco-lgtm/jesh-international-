@@ -18,8 +18,8 @@ export function Footer() {
             <div className="lg:col-span-4 space-y-6">
               <BrandMark variant="full" />
               <p className="max-w-sm text-sm leading-relaxed text-ivory-muted/85">
-                Dedicated to bringing authentic Indian spices, 24 varieties of premium flavoured teas,
-                7 varieties of Assam tea leaves, and carefully selected agricultural products from farm to family.
+                Dedicated to bringing authentic Indian spices, 9 varieties of premium flavoured teas,
+                and carefully selected agricultural products from farm to family.
               </p>
               <p className="font-serif text-lg italic text-gold-light">
                 “{SITE_CONFIG.secondaryTagline}”

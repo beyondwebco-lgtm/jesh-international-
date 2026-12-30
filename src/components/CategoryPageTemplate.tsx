@@ -86,12 +86,11 @@ export function CategoryPageTemplate({
                     Complete Collection Notice
                   </p>
                   <h2 className="font-serif text-3xl text-ivory">
-                    24 Premium Flavoured Tea Varieties Available
+                    9 Premium Flavoured Tea Varieties Available
                   </h2>
                   <p className="mt-3 text-sm sm:text-base leading-relaxed text-ivory-muted/90">
-                    Four signature blends are highlighted above alongside our additional varieties
-                    entry. Enquire directly with JESH INTERNATIONAL to receive details on the full
-                    assortment of 24 flavoured teas sourced from Guwahati, Assam.
+                    Explore our unified collection of 9 flavoured teas, herbal green teas, and
+                    classic Assam CTC &amp; masala blends sourced directly from Guwahati, Assam.
                   </p>
                 </div>
                 <Link
@@ -99,34 +98,6 @@ export function CategoryPageTemplate({
                   className="inline-flex shrink-0 items-center gap-2 bg-gold px-7 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-espresso-deep transition-colors hover:bg-gold-light"
                 >
                   <span>Request Tea List</span>
-                  <ArrowUpRight className="h-4 w-4" />
-                </Link>
-              </div>
-            </Reveal>
-          )}
-
-          {/* Dedicated leaf note for Assam Tea */}
-          {category.slug === 'assam-tea' && (
-            <Reveal className="mt-14">
-              <div className="border border-gold/35 bg-forest-deep/85 p-8 sm:p-10 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-                <div className="max-w-2xl">
-                  <p className="text-[11px] uppercase tracking-[0.26em] text-gold-light mb-2">
-                    Direct Guwahati Sourcing
-                  </p>
-                  <h2 className="font-serif text-3xl text-ivory">
-                    Seven Varieties of Assam Tea Leaves
-                  </h2>
-                  <p className="mt-3 text-sm sm:text-base leading-relaxed text-ivory-muted/90">
-                    All seven varieties of Assam tea leaves are sourced directly from Guwahati,
-                    Assam and are available for wholesale trade enquiries. Please reach out for
-                    current leaf availability and buyer details.
-                  </p>
-                </div>
-                <Link
-                  href={`/contact/?category=${encodeURIComponent(category.name)}#enquiry`}
-                  className="inline-flex shrink-0 items-center gap-2 bg-gold px-7 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-espresso-deep transition-colors hover:bg-gold-light"
-                >
-                  <span>Enquire About Wholesale</span>
                   <ArrowUpRight className="h-4 w-4" />
                 </Link>
               </div>

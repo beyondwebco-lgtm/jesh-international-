@@ -41,7 +41,7 @@ const SLIDES: HeroSlide[] = [
     shortLabel: 'Assam Teas',
     heading: 'Exceptional Tea. Extraordinary Moments.',
     description:
-      'Experience our collection of 24 premium flavoured teas, sourced directly from a tea blender in Guwahati, Assam.',
+      'Experience our collection of 9 premium flavoured teas, sourced directly from a tea blender in Guwahati, Assam.',
     image: '/images/hero-tea.webp',
     alt: 'Steaming handcrafted teacup pouring amber Assam tea beside loose leaves, dried rose petals and peach slices overlooking misty tea hills',
     objectPosition: 'object-center',

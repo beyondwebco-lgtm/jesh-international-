@@ -8,18 +8,16 @@ import { ProductCard } from './ProductCard';
 import { Reveal, SplitHeading, MaskReveal } from './Reveal';
 
 const TEA_HIGHLIGHTS = [
-  '24 Premium Flavoured Tea Varieties',
-  '7 Varieties of Assam Tea Leaves',
-  'Carefully Selected Blends',
+  '9 Premium Flavoured Tea Varieties',
+  'Assam CTC & Masala Blends',
+  'Hot & Iced Tea Options',
   'Direct Sourcing from Guwahati, Assam',
   'Wholesale Enquiries Welcome',
 ];
 
 export function TeaExperienceSection() {
   const railRef = useRef<HTMLDivElement>(null);
-  const teaProducts = PRODUCTS.filter(
-    (p) => p.category === 'premium-teas' || p.category === 'assam-tea'
-  );
+  const teaProducts = PRODUCTS.filter((p) => p.category === 'premium-teas');
 
   const scrollRail = (dir: 'left' | 'right') => {
     const el = railRef.current;
@@ -73,9 +71,9 @@ export function TeaExperienceSection() {
 
             <Reveal delay={0.12}>
               <p className="max-w-xl text-base sm:text-lg leading-relaxed text-ivory-muted/95">
-                Discover 24 varieties of premium flavoured teas sourced directly from a tea blender
-                in Guwahati, Assam. From delicate rose and peach blends to refreshing green tea and
-                aromatic masala blends, experience an extraordinary journey of flavour.
+                Discover 9 varieties of premium flavoured teas, herbal green teas, and classic
+                Assam blends sourced directly from a tea blender in Guwahati, Assam. From rose and
+                peach iced teas to soothing Slim Tox, Ten Herbs, and masala blends.
               </p>
             </Reveal>
 
@@ -100,13 +98,6 @@ export function TeaExperienceSection() {
                 >
                   <span>Explore Premium Teas</span>
                   <ArrowUpRight className="h-4 w-4" />
-                </Link>
-                <Link
-                  href="/products/assam-tea/"
-                  className="inline-flex items-center gap-2 border-b border-gold/60 pb-1 text-xs uppercase tracking-[0.2em] text-gold-light transition-colors hover:border-gold hover:text-ivory"
-                >
-                  <span>Assam Tea Leaves</span>
-                  <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>
             </Reveal>
