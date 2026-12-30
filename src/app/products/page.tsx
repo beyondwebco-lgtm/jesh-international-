@@ -17,7 +17,7 @@ export default function ProductsPage() {
       <PageHeader
         eyebrow="Complete Product Portfolio"
         title="Our Products"
-        description="Explore seven carefully sourced categories spanning Indian whole and ground spices, 24 premium flavoured teas, 7 varieties of Assam tea leaves, fresh agricultural produce, seasonal fruits, and cashew nuts."
+        description="Explore seven carefully sourced categories spanning Indian whole and ground spices, 9 premium flavoured teas, 7 varieties of Assam tea leaves, fresh agricultural produce, seasonal fruits, and cashew nuts."
         image="/images/hero-spices.webp"
         imageAlt="Curated Indian spices on dark rustic wood"
         breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Our Products' }]}
