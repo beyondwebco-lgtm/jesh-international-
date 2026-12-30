@@ -91,7 +91,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Everyday fresh Indian kitchen staples — onions, garlic, and ginger — supplied to regional markets and wholesale trade buyers.',
     originNote: 'Fresh regional agricultural sourcing',
-    heroImage: '/images/prod-ginger.webp',
+    heroImage: '/images/prod-ginger.jpg',
     heroAlt: 'Fresh raw ginger roots sliced on dark charred wood with golden lighting',
     highlights: [
       'Essential fresh produce for kitchens and trade',
@@ -158,8 +158,8 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription:
       'Aromatic rolled cinnamon bark offering warm, woody sweetness ideal for curries, rice dishes, and artisanal infusions.',
     originTag: 'Northeast India & Nizamabad',
-    image: '/images/prod-cinnamon.webp',
-    alt: 'Tightly rolled cinnamon bark sticks tied with natural twine on dark charred wood',
+    image: '/images/prod-cinnamon.jpg',
+    alt: 'Tightly rolled aromatic cinnamon bark sticks',
     featured: true,
   },
   {
@@ -208,6 +208,18 @@ export const PRODUCTS: ProductItem[] = [
     originTag: 'India',
     image: '/images/prod-stone-flower.webp',
     alt: 'Dried black stone flower aromatic lichen arranged in a small brass saucer',
+    featured: false,
+  },
+  {
+    id: 'star-anise',
+    name: 'Star Anise',
+    category: 'whole-spices',
+    categoryLabel: 'Whole Spices',
+    shortDescription:
+      'Whole eight-pointed aromatic star anise pods imparting sweet liquorice warmth to biryanis, gravies, masala chai, and spice blends.',
+    originTag: 'Northeast India & Nizamabad',
+    image: '/images/prod-star-anise.jpg',
+    alt: 'Whole dried star anise pods resting on a carved wooden spoon',
     featured: false,
   },
   {
@@ -404,7 +416,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription:
       'Fresh deep purple-red onions forming the savoury foundation of everyday home kitchens and commercial food service.',
     originTag: 'Agricultural Supply',
-    image: '/images/prod-onions.webp',
+    image: '/images/prod-onions.jpg',
     alt: 'Glossy deep purple-red Indian onions resting in a rustic woven dark tray',
     featured: false,
   },
@@ -416,7 +428,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription:
       'Plump whole Indian garlic bulbs with crisp ivory skins and unmistakable savoury depth for retail and bulk supply.',
     originTag: 'Agricultural Supply',
-    image: '/images/prod-garlic.webp',
+    image: '/images/prod-garlic.jpg',
     alt: 'Plump whole ivory garlic bulbs and peeled cloves on dark slate stone',
     featured: false,
   },
@@ -428,7 +440,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription:
       'Fresh aromatic ginger roots bringing bright, warming zest to spice pastes, beverages, and wholesale produce orders.',
     originTag: 'Agricultural Supply',
-    image: '/images/prod-ginger.webp',
+    image: '/images/prod-ginger.jpg',
     alt: 'Fresh earthy raw ginger roots sliced to show pale yellow interior on dark wood',
     featured: false,
   },
@@ -454,7 +466,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription:
       'Ruby-red pomegranates brimming with jewel-like crimson arils, selected carefully for seasonal retail and wholesale buyers.',
     originTag: 'Seasonal Harvest',
-    image: '/images/prod-pomegranates.webp',
+    image: '/images/prod-pomegranates.jpg',
     alt: 'Whole ruby-red pomegranates with one split open revealing glistening crimson arils',
     featured: false,
   },
