@@ -39,11 +39,11 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     eyebrow: 'Category 01 · Whole Botanicals',
     description:
       'Aromatic whole spices prized for intact essential oils, vivid natural colour, and layered Indian flavour — sourced from Kerala and Northeast India.',
-    originNote: 'Sourced from Northeast India & Nizambad',
+    originNote: 'Sourced from Northeast India & Nizamabad',
     heroImage: '/images/prod-cardamom.webp',
     heroAlt: 'Whole green cardamom pods in a dark wooden scoop on espresso slate',
     highlights: [
-      'Sourced from Northeast India & Nizambad',
+      'Sourced from Northeast India & Nizamabad',
       'No artificial flavours, colours, or preservatives',
       'Available for wholesale and retail trade enquiries',
     ],
@@ -108,7 +108,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Seasonal Indian mangoes and pomegranates selected for natural sweetness, vibrant presentation, and trade distribution.',
     originNote: 'Seasonal Indian fruit harvests',
-    heroImage: '/images/prod-mangoes.webp',
+    heroImage: '/images/prod-mangoes-hero.jpg',
     heroAlt: 'Ripe golden-saffron Indian mangoes arranged on a dark matte slate platter',
     highlights: [
       'Harvested in season for authentic flavour',
@@ -145,7 +145,7 @@ export const PRODUCTS: ProductItem[] = [
     categoryLabel: 'Whole Spices',
     shortDescription:
       'Fragrant green cardamom pods prized for their sweet, floral aroma and versatile place in Indian cuisine and spiced teas.',
-    originTag: 'Northeast India & Nizambad',
+    originTag: 'Northeast India & Nizamabad',
     image: '/images/prod-cardamom.webp',
     alt: 'Plump green cardamom pods spilling from a dark wooden scoop onto dark slate',
     featured: true,
@@ -157,7 +157,7 @@ export const PRODUCTS: ProductItem[] = [
     categoryLabel: 'Whole Spices',
     shortDescription:
       'Aromatic rolled cinnamon bark offering warm, woody sweetness ideal for curries, rice dishes, and artisanal infusions.',
-    originTag: 'Northeast India & Nizambad',
+    originTag: 'Northeast India & Nizamabad',
     image: '/images/prod-cinnamon.webp',
     alt: 'Tightly rolled cinnamon bark sticks tied with natural twine on dark charred wood',
     featured: true,
@@ -169,7 +169,7 @@ export const PRODUCTS: ProductItem[] = [
     categoryLabel: 'Whole Spices',
     shortDescription:
       'Whole dark-mahogany clove buds rich in deep, warming pungency for biryanis, gravies, and traditional spice blends.',
-    originTag: 'Northeast India & Nizambad',
+    originTag: 'Northeast India & Nizamabad',
     image: '/images/prod-cloves.webp',
     alt: 'Whole dried clove buds heaped in a hammered antique brass bowl on espresso stone',
     featured: false,
@@ -181,7 +181,7 @@ export const PRODUCTS: ProductItem[] = [
     categoryLabel: 'Whole Spices',
     shortDescription:
       'Delicate crimson-amber lacy mace blades (javitri) prized for subtle nutmeg warmth and refined aromatic elegance.',
-    originTag: 'Northeast India & Nizambad',
+    originTag: 'Northeast India & Nizamabad',
     image: '/images/prod-mace.webp',
     alt: 'Dried lacy crimson-amber mace blades beside a dark walnut dish on slate',
     featured: false,
@@ -193,7 +193,7 @@ export const PRODUCTS: ProductItem[] = [
     categoryLabel: 'Whole Spices',
     shortDescription:
       'Bold, deeply aromatic whole black peppercorns delivering sharp, lingering heat rooted in classic South Indian harvests.',
-    originTag: 'Northeast India & Nizambad',
+    originTag: 'Northeast India & Nizamabad',
     image: '/images/prod-black-pepper.webp',
     alt: 'Whole black peppercorns inside a matte black ceramic bowl on dark stone',
     featured: true,
@@ -241,7 +241,7 @@ export const PRODUCTS: ProductItem[] = [
     categoryLabel: 'Whole Spices',
     shortDescription:
       'Earthy whole raw and dried turmeric fingers displaying a luminous golden-orange interior and warm, grounding aroma — sourced from Erode, Salem, Lakadong, Rajapuri, and Nizamabad.',
-    originTag: 'Northeast India & Nizambad',
+    originTag: 'Northeast India & Nizamabad',
     image: '/images/prod-turmeric-fingers.webp',
     alt: 'Whole raw dried turmeric fingers with one snapped open showing bright golden interior',
     featured: true,
@@ -442,7 +442,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDescription:
       'Golden-saffron seasonal Indian mangoes prized for lush aroma and natural sweetness during peak harvest months.',
     originTag: 'Seasonal Harvest',
-    image: '/images/prod-mangoes.webp',
+    image: '/images/prod-mangoes.jpg',
     alt: 'Ripe golden-saffron Indian mangoes with a halved mango on dark matte slate',
     featured: false,
   },
