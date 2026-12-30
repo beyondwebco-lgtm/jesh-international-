@@ -39,8 +39,11 @@ export function WhyChooseUsSection() {
           </div>
           <Reveal delay={0.14} className="max-w-md">
             <p className="text-sm sm:text-base leading-relaxed text-ivory-muted/85">
-              Our commitment to honest sourcing keeps Indian spices true to their natural colour,
-              aroma, and flavour — with no artificial flavours, colours, or preservatives.
+              Jesh International, marketing an aromatic blend of quintessential Indian spices that
+              are sourced naturally —{' '}
+              <strong className="font-semibold text-gold-light">
+                NO artificial flavors, colors, or preservatives.
+              </strong>
             </p>
           </Reveal>
         </div>

@@ -28,7 +28,7 @@ const SLIDES: HeroSlide[] = [
     shortLabel: 'Indian Spices',
     heading: 'From Farm to Family',
     description:
-      'Discover the rich aroma, authentic flavours and natural goodness of carefully sourced Indian spices.',
+      'Jesh International, marketing an aromatic blend of quintessential Indian spices that are sourced naturally — NO artificial flavors, colors, or preservatives.',
     image: '/images/hero-spices.webp',
     alt: 'Whole Indian spices including cardamom, cinnamon, star anise, red chillies, turmeric, cloves and black pepper on dark wood',
     objectPosition: 'object-center',

@@ -18,7 +18,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow={`About ${SITE_CONFIG.name}`}
         title="Naturally Sourced. Authentically Indian."
-        description="Founded by Mrs. Sheela Jeremiah, JESH INTERNATIONAL brings the authentic flavours and natural richness of Indian spices, premium teas, and agricultural products from farms to families."
+        description="Founded by Mrs. Sheela Jeremiah, JESH INTERNATIONAL brings the authentic flavours and natural richness of Indian spices, premium teas, and agricultural products From Farms to Families."
         image="/images/farm-kerala.webp"
         imageAlt="Misty Kerala spice plantation at sunrise"
         breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'About Us' }]}
@@ -50,7 +50,11 @@ export default function AboutPage() {
                   <p>
                     JESH INTERNATIONAL, founded by {SITE_CONFIG.proprietor}, is dedicated to
                     bringing the authentic flavours and natural richness of Indian spices, premium
-                    teas and agricultural products to customers.
+                    teas, and agricultural products to customers. We bring an aromatic blend of
+                    quintessential Indian spices that are sourced naturally — with{' '}
+                    <strong className="font-semibold text-gold-light">
+                      NO artificial flavors, colors, or preservatives.
+                    </strong>
                   </p>
                   <p>
                     With three years of market experience, we supply carefully sourced products

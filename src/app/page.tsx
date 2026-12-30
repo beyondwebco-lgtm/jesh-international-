@@ -76,8 +76,20 @@ export default function HomePage() {
                     across Karnataka, Andhra Pradesh, Rajasthan and other markets.
                   </p>
                   <p>
-                    Our passion is to bring the finest and most authentic flavours from farms to
-                    families, with a commitment to quality and natural goodness.
+                    Jesh International, marketing an aromatic blend of quintessential Indian spices
+                    that are sourced naturally.
+                  </p>
+                </div>
+              </Reveal>
+
+              <Reveal delay={0.16}>
+                <div className="border border-gold/45 bg-espresso-deep/85 px-5 py-4 flex flex-col gap-1">
+                  <p className="text-[10px] uppercase tracking-[0.26em] text-gold-light">
+                    Our Purity Promise
+                  </p>
+                  <p className="font-serif text-lg sm:text-xl font-semibold tracking-wide text-ivory">
+                    <span className="text-gold-light">NO</span> artificial flavors, colors, or
+                    preservatives.
                   </p>
                 </div>
               </Reveal>
