@@ -4,6 +4,7 @@ export const SITE_CONFIG = {
   proprietorRole: 'Proprietor, JESH INTERNATIONAL',
   primaryTagline: 'FROM FARM TO FAMILY',
   secondaryTagline: 'Spice Things Up, Naturally!',
+  visionTagline: 'Every Bite You Take, Shaping the Future.',
   experienceYears: 3,
   siteUrl: 'https://jeshinternational.com', // Update upon production domain assignment
   address: {

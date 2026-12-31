@@ -241,6 +241,9 @@ export default function HomePage() {
                   structured message ready to send directly through WhatsApp once our official
                   business number is connected.
                 </p>
+                <p className="mt-6 border-l-2 border-gold pl-5 font-serif text-xl sm:text-2xl italic text-gold-light">
+                  “{SITE_CONFIG.visionTagline}”
+                </p>
               </Reveal>
 
               <Reveal delay={0.14}>

@@ -89,7 +89,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     shortName: 'Agricultural Products',
     eyebrow: 'Category 04 · Culinary Essentials',
     description:
-      'Everyday fresh Indian kitchen staples — onions, garlic, and ginger — supplied to regional markets and wholesale trade buyers.',
+      'Everyday Indian kitchen staples — onions, garlic, ginger, Basmati rice, and Sona Masoori rice (long) — supplied to regional markets and wholesale trade buyers.',
     originNote: 'Fresh regional agricultural sourcing',
     heroImage: '/images/prod-ginger.jpg',
     heroAlt: 'Fresh raw ginger roots sliced on dark charred wood with golden lighting',
@@ -140,7 +140,7 @@ export const PRODUCTS: ProductItem[] = [
   // Whole Spices
   {
     id: 'cardamom',
-    name: 'Cardamom',
+    name: 'Cardamom - Normal/Fruit',
     category: 'whole-spices',
     categoryLabel: 'Whole Spices',
     shortDescription:
@@ -152,7 +152,7 @@ export const PRODUCTS: ProductItem[] = [
   },
   {
     id: 'cinnamon',
-    name: 'Cinnamon',
+    name: 'Cinnamon - Broken/Roll',
     category: 'whole-spices',
     categoryLabel: 'Whole Spices',
     shortDescription:
@@ -442,6 +442,30 @@ export const PRODUCTS: ProductItem[] = [
     originTag: 'Agricultural Supply',
     image: '/images/prod-ginger.jpg',
     alt: 'Fresh earthy raw ginger roots sliced to show pale yellow interior on dark wood',
+    featured: false,
+  },
+  {
+    id: 'basmati-rice',
+    name: 'Basmati Rice',
+    category: 'agricultural-products',
+    categoryLabel: 'Fresh Agricultural Products',
+    shortDescription:
+      'Extra-long, slender aromatic Indian Basmati rice prized for its delicate fragrance, fluffy separate grains, and classic place in biryanis and festive dishes.',
+    originTag: 'Agricultural Supply',
+    image: '/images/prod-basmati-rice.jpg',
+    alt: 'Long-grain aromatic white Indian Basmati rice in a handcrafted wooden bowl',
+    featured: false,
+  },
+  {
+    id: 'sona-masoori-rice-long',
+    name: 'Sona Masoori Rice (Long)',
+    category: 'agricultural-products',
+    categoryLabel: 'Fresh Agricultural Products',
+    shortDescription:
+      'Lightweight, aromatic long-grain Sona Masoori rice known for soft, fluffy texture and everyday versatility across South Indian homes, hospitality, and wholesale supply.',
+    originTag: 'Agricultural Supply',
+    image: '/images/prod-sona-masoori-rice.jpg',
+    alt: 'Clean ivory long-grain Sona Masoori rice heaped in a rustic bowl',
     featured: false,
   },
 

@@ -21,9 +21,14 @@ export function Footer() {
                 Dedicated to bringing authentic Indian spices, 9 varieties of premium flavoured teas,
                 and carefully selected agricultural products from farm to family.
               </p>
-              <p className="font-serif text-lg italic text-gold-light">
-                “{SITE_CONFIG.secondaryTagline}”
-              </p>
+              <div className="space-y-1.5">
+                <p className="font-serif text-lg italic text-gold-light">
+                  “{SITE_CONFIG.secondaryTagline}”
+                </p>
+                <p className="text-xs uppercase tracking-[0.16em] text-ivory-muted/75">
+                  {SITE_CONFIG.visionTagline}
+                </p>
+              </div>
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <span className="inline-flex items-center border border-gold/30 bg-espresso-light/60 px-3 py-1 text-[10px] uppercase tracking-[0.22em] text-gold-light">
                   Est. {SITE_CONFIG.experienceYears} Years Experience

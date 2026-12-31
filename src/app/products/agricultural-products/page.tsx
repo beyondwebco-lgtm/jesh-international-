@@ -5,7 +5,7 @@ import { CategoryPageTemplate } from '@/components/CategoryPageTemplate';
 export const metadata: Metadata = {
   title: 'Fresh Agricultural Products',
   description:
-    'Fresh Indian onions, garlic, and ginger supplied for retail, hospitality, and wholesale agricultural trade.',
+    'Fresh Indian onions, garlic, ginger, Basmati rice, and Sona Masoori rice (long) supplied for retail, hospitality, and wholesale agricultural trade.',
 };
 
 export default function AgriculturalProductsPage() {
